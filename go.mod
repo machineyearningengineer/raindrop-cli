@@ -3,7 +3,7 @@ module github.com/machineyearningengineer/raindrop-cli
 go 1.26.5
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 )
 
